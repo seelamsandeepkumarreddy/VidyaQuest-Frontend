@@ -1,0 +1,196 @@
+﻿Starting a Gradle Daemon, 1 incompatible and 2 stopped Daemons could not be reused, use --status for details
+> Task :app:clean
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:processDebugNavigationResources
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:javaPreCompileDebug
+> Task :app:parseDebugLocalResources
+> Task :app:mergeDebugAssets
+> Task :app:generateDebugRFile
+> Task :app:compressDebugAssets
+> Task :app:checkDebugDuplicateClasses
+> Task :app:desugarDebugFileDependencies
+> Task :app:mergeLibDexDebug
+> Task :app:checkDebugAarMetadata
+> Task :app:compileDebugNavigationResources
+> Task :app:mapDebugSourceSetPaths
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:mergeDebugResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:mergeDebugJniLibFolders
+> Task :app:mergeDebugNativeLibs
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so. Run with --info option to learn more.
+
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:processDebugManifestForPackage
+> Task :app:processDebugResources
+> Task :app:mergeExtDexDebug
+> Task :app:compileDebugKotlin
+./gradlew : e: file:///C:/Users/sande/A
+ndroidStudioProjects/RuralQuest/app/src
+/main/java/com/example/ruralquest/Admin
+DashboardScreen.kt:668:32 Unresolved 
+reference 'copy'.
+At line:1 char:1
++ ./gradlew clean :app:assembleDebug > 
+build_fix_check.log 2>&1 ; Get-C ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpe   
+ cified: (e: file:///C:/U...feren    
+ce 'copy'.:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId : Native   
+ CommandError
+ 
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/ClassAnalyticsScr
+een.kt:361:41 Unresolved reference 
+'avgAccuracy'.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/ClassAnalyticsScr
+een.kt:546:21 Unresolved reference 
+'Canvas'.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/ClassAnalyticsScr
+een.kt:552:37 Function invocation 
+'size(...)' expected.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/ClassAnalyticsScr
+een.kt:552:42 Function invocation 
+'width(...)' expected.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/ClassAnalyticsScr
+een.kt:553:38 Function invocation 
+'size(...)' expected.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/ClassAnalyticsScr
+een.kt:553:43 Function invocation 
+'height(...)' expected.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/ClassAnalyticsScr
+een.kt:559:25 Unresolved reference 
+'drawArc'.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/ClassAnalyticsScr
+een.kt:569:25 Unresolved reference 
+'drawArc'.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/ClassAnalyticsScr
+een.kt:579:25 Unresolved reference 
+'drawArc'.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/ForgotPasswordScr
+een.kt:368:42 No 'set' operator method 
+providing array access.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/MainActivity.kt:7
+97:21 No value passed for parameter 
+'currentUserId'.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/MainActivity.kt:7
+97:21 No value passed for parameter 
+'currentUserRole'.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/StudentData.kt:71
+:17 No value passed for parameter 'id'.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/api/MockApiServic
+e.kt:9:1 Class 'MockApiService' is not 
+abstract and does not implement 
+abstract member:
+suspend fun getNotifications(grade: 
+String, role: String, userId: Int? = 
+...): Response<NotificationsResponse>
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/api/MockApiServic
+e.kt:210:5 'getNotifications' 
+overrides nothing. Potential 
+signatures for overriding:
+suspend fun getNotifications(grade: 
+String, role: String, userId: Int? = 
+...): Response<NotificationsResponse>
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/api/MockApiServic
+e.kt:233:9 Unresolved reference 
+'delay'.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/api/MockApiServic
+e.kt:234:99 Argument type mismatch: 
+actual type is 'String', but 'Int' was 
+expected.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/api/Models.kt:335
+:21 Unresolved reference 'R'.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/api/Models.kt:336
+:16 Unresolved reference 'Color'.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/api/Models.kt:336
+:24 Unresolved reference 'Color'.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/api/Models.kt:355
+:20 Unresolved reference 'Color'.
+e: file:///C:/Users/sande/AndroidStudio
+Projects/RuralQuest/app/src/main/java/c
+om/example/ruralquest/api/Models.kt:356
+:18 Unresolved reference 'Color'.
+
+> Task :app:compileDebugKotlin FAILED
+
+FAILURE: Build failed with an 
+exception.
+
+* What went wrong:
+Execution failed for task 
+':app:compileDebugKotlin'.
+> A failure occurred while executing or
+g.jetbrains.kotlin.compilerRunner.Gradl
+eCompilerRunnerWithWorkers$GradleKotlin
+CompilerWorkAction
+   > Compilation error. See log for 
+more details
+
+* Try:
+> Run with --stacktrace option to get 
+the stack trace.
+> Run with --info or --debug option to 
+get more log output.
+> Run with --scan to generate a Build 
+Scan (Powered by Develocity).
+> Get more help at 
+https://help.gradle.org.
+
+BUILD FAILED in 1m 39s
+30 actionable tasks: 30 executed

@@ -1,0 +1,91 @@
+﻿> Task :app:clean
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:processDebugNavigationResources
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:javaPreCompileDebug
+> Task :app:parseDebugLocalResources
+> Task :app:mergeDebugAssets
+> Task :app:generateDebugRFile
+> Task :app:checkDebugDuplicateClasses
+> Task :app:desugarDebugFileDependencies
+> Task :app:compileDebugNavigationResources
+> Task :app:mergeLibDexDebug
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :app:compressDebugAssets
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:mergeDebugJniLibFolders
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:mergeDebugNativeLibs
+> Task :app:processDebugManifestForPackage
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so. Run with --info option to learn more.
+
+> Task :app:mergeDebugResources
+> Task :app:mergeExtDexDebug
+> Task :app:processDebugResources
+
+> Task :app:compileDebugKotlin FAILED
+./gradlew : e: file:///C:/Users/sande
+/AndroidStudioProjects/RuralQuest/app
+/src/main/java/com/example/ruralquest
+/ForgotPasswordScreen.kt:368:43 
+Unresolved reference 'removeAt'.
+At line:1 char:1
++ ./gradlew clean :app:assembleDebug 
+> build_final_verify_2.log 2>&1 ;  
+...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpe 
+   cified: (e: file:///C:/U...nce '  
+  removeAt'.:String) [], RemoteExc   
+ eption
+    + FullyQualifiedErrorId : Native 
+   CommandError
+ 
+e: file:///C:/Users/sande/AndroidStud
+ioProjects/RuralQuest/app/src/main/ja
+va/com/example/ruralquest/ForgotPassw
+ordScreen.kt:369:43 None of the 
+following candidates is applicable:
+fun WindowInsets.add(insets: 
+WindowInsets): WindowInsets
+fun MutableIntObjectMap<MutableIntSet
+>.add(key: Int, value: Int): Unit
+
+FAILURE: Build failed with an 
+exception.
+
+* What went wrong:
+Execution failed for task 
+':app:compileDebugKotlin'.
+> A failure occurred while executing 
+org.jetbrains.kotlin.compilerRunner.G
+radleCompilerRunnerWithWorkers$Gradle
+KotlinCompilerWorkAction
+   > Compilation error. See log for 
+more details
+
+* Try:
+> Run with --stacktrace option to 
+get the stack trace.
+> Run with --info or --debug option 
+to get more log output.
+> Run with --scan to generate a 
+Build Scan (Powered by Develocity).
+> Get more help at 
+https://help.gradle.org.
+
+BUILD FAILED in 25s
+30 actionable tasks: 30 executed

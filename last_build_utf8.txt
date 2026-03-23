@@ -1,0 +1,73 @@
+﻿> Task :app:clean
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:processDebugNavigationResources
+> Task :app:parseDebugLocalResources
+> Task :app:generateDebugRFile
+
+> Task :app:compileDebugKotlin FAILED
+./gradlew : e: file:///C:/Users/san
+de/AndroidStudioProjects/RuralQuest
+/app/src/main/java/com/example/rura
+lquest/ContentUploadScreen.kt:35:26
+ Unresolved reference 'MediaType'.
+At line:1 char:1
++ ./gradlew clean 
+:app:compileDebugKotlin > 
+last_build.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : 
+NotSp    ecified: (e: 
+file:///C:/U...ce     
+'MediaType'.:String) [], Remote    
+Exception
+    + FullyQualifiedErrorId : 
+Nativ    eCommandError
+ 
+e: file:///C:/Users/sande/AndroidSt
+udioProjects/RuralQuest/app/src/mai
+n/java/com/example/ruralquest/Conte
+ntUploadScreen.kt:38:28 Unresolved 
+reference 'RequestBody'.
+e: file:///C:/Users/sande/AndroidSt
+udioProjects/RuralQuest/app/src/mai
+n/java/com/example/ruralquest/Conte
+ntUploadScreen.kt:138:79 
+Unresolved reference 
+'toMediaTypeOrNull'.
+e: file:///C:/Users/sande/AndroidSt
+udioProjects/RuralQuest/app/src/mai
+n/java/com/example/ruralquest/Conte
+ntUploadScreen.kt:139:68 
+Unresolved reference 
+'asRequestBody'.
+
+FAILURE: Build failed with an 
+exception.
+
+* What went wrong:
+Execution failed for task 
+':app:compileDebugKotlin'.
+> A failure occurred while 
+executing org.jetbrains.kotlin.comp
+ilerRunner.GradleCompilerRunnerWith
+Workers$GradleKotlinCompilerWorkAct
+ion
+   > Compilation error. See log 
+for more details
+
+* Try:
+> Run with --stacktrace option to 
+get the stack trace.
+> Run with --info or --debug 
+option to get more log output.
+> Run with --scan to generate a 
+Build Scan (Powered by Develocity).
+> Get more help at 
+https://help.gradle.org.
+
+BUILD FAILED in 17s
+7 actionable tasks: 7 executed

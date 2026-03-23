@@ -1,0 +1,98 @@
+﻿> Task :app:clean
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:processDebugNavigationResources
+> Task :app:parseDebugLocalResources
+> Task :app:generateDebugRFile
+
+> Task :app:compileDebugKotlin FAILED
+./gradlew : e: file:///C:/Users/san
+de/AndroidStudioProjects/RuralQuest
+/app/src/main/java/com/example/rura
+lquest/ContentUploadScreen.kt:34:26
+ Unresolved reference 'MediaType'.
+At line:1 char:1
++ ./gradlew clean 
+:app:compileDebugKotlin > 
+build_errors_clean.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~
+    + CategoryInfo          : NotS 
+   pecified: (e: file:///C:/U...c  
+  e 'MediaType'.:String) [], Rem   
+ oteException
+    + FullyQualifiedErrorId : Nati 
+   veCommandError
+ 
+e: file:///C:/Users/sande/AndroidSt
+udioProjects/RuralQuest/app/src/mai
+n/java/com/example/ruralquest/Conte
+ntUploadScreen.kt:36:28 Unresolved 
+reference 'RequestBody'.
+e: file:///C:/Users/sande/AndroidSt
+udioProjects/RuralQuest/app/src/mai
+n/java/com/example/ruralquest/Conte
+ntUploadScreen.kt:136:64 
+Unresolved reference 
+'asRequestBody'.
+e: file:///C:/Users/sande/AndroidSt
+udioProjects/RuralQuest/app/src/mai
+n/java/com/example/ruralquest/Conte
+ntUploadScreen.kt:136:96 
+Unresolved reference 
+'toMediaTypeOrNull'.
+e: file:///C:/Users/sande/AndroidSt
+udioProjects/RuralQuest/app/src/mai
+n/java/com/example/ruralquest/MainA
+ctivity.kt:956:41 No parameter 
+with name 'author_id' found.
+e: file:///C:/Users/sande/AndroidSt
+udioProjects/RuralQuest/app/src/mai
+n/java/com/example/ruralquest/MainA
+ctivity.kt:957:41 No parameter 
+with name 'target_grade' found.
+e: file:///C:/Users/sande/AndroidSt
+udioProjects/RuralQuest/app/src/mai
+n/java/com/example/ruralquest/MainA
+ctivity.kt:1199:21 No parameter 
+with name 'recentUploads' found.
+e: file:///C:/Users/sande/AndroidSt
+udioProjects/RuralQuest/app/src/mai
+n/java/com/example/ruralquest/MainA
+ctivity.kt:1202:21 No parameter 
+with name 'onUsersClick' found.
+e: file:///C:/Users/sande/AndroidSt
+udioProjects/RuralQuest/app/src/mai
+n/java/com/example/ruralquest/MainA
+ctivity.kt:1204:21 No parameter 
+with name 'onSettingsClick' found.
+
+FAILURE: Build failed with an 
+exception.
+
+* What went wrong:
+Execution failed for task 
+':app:compileDebugKotlin'.
+> A failure occurred while 
+executing org.jetbrains.kotlin.comp
+ilerRunner.GradleCompilerRunnerWith
+Workers$GradleKotlinCompilerWorkAct
+ion
+   > Compilation error. See log 
+for more details
+
+* Try:
+> Run with --stacktrace option to 
+get the stack trace.
+> Run with --info or --debug 
+option to get more log output.
+> Run with --scan to generate a 
+Build Scan (Powered by Develocity).
+> Get more help at 
+https://help.gradle.org.
+
+BUILD FAILED in 24s
+7 actionable tasks: 7 executed

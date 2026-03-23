@@ -1,0 +1,350 @@
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:generateDebugRFile UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :app:mergeLibDexDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :app:mergeDebugNativeLibs UP-TO-DATE
+> Task :app:stripDebugDebugSymbols UP-TO-DATE
+> Task :app:validateSigningDebug UP-TO-DATE
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+
+> Task :app:compileDebugKotlin FAILED
+./gradlew : e: file:///C:/Users/sande/An
+droidStudioProjects/RuralQuest/app/src/m
+ain/java/com/example/ruralquest/ClassAna
+lyticsScreen.kt:29:25 Unresolved 
+reference 'unit'.
+At line:1 char:1
++ ./gradlew assembleDebug 
+--console=plain > build_output.log 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecif 
+   ied: (e: file:///C:/U...ference 'un  
+  it'.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCom 
+   mandError
+ 
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:81:42 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:81:60 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:93:53 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:103:50 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:112:53 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:122:50 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:127:50 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:132:50 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:137:50 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:147:38 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:147:56 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:156:30 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:160:49 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:174:51 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:176:42 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:176:59 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:183:49 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:185:52 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:208:20 Argument type mismatch: 
+actual type is 'Comparator<uninferred T 
+(of fun <T> Comparator<T>.then)>', but 
+'Modifier' was expected.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:209:25 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:210:14 Cannot infer type for this 
+parameter. Specify it explicitly.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:210:19 Argument type mismatch: 
+actual type is 'Modifier', but 
+'Comparator<in uninferred T (of fun <T> 
+Comparator<T>.then)>' was expected.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:211:39 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:213:69 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:214:61 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:219:29 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:224:45 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:225:47 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:233:53 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:237:50 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:254:53 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:260:53 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:262:56 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:279:39 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:281:69 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:282:61 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:284:47 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:292:50 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:321:58 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:326:40 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:333:58 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:344:39 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:346:69 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:347:61 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:349:47 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:358:50 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:363:33 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:364:65 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:386:61 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:390:53 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:393:66 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:452:39 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:454:69 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:455:61 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:457:47 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:466:50 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:474:50 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:477:57 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:523:82 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:523:146 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:541:53 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:545:58 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:547:58 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:563:45 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/ClassAnalyticsScreen
+.kt:564:49 Unresolved reference 'dp'.
+e: file:///C:/Users/sande/AndroidStudioP
+rojects/RuralQuest/app/src/main/java/com
+/example/ruralquest/api/MockApiService.k
+t:9:1 Class 'MockApiService' is not 
+abstract and does not implement 
+abstract member:
+suspend fun getStudentsByGrade(grade: 
+String): Response<StudentsResponse>
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task 
+':app:compileDebugKotlin'.
+> A failure occurred while executing org
+.jetbrains.kotlin.compilerRunner.GradleC
+ompilerRunnerWithWorkers$GradleKotlinCom
+pilerWorkAction
+   > Compilation error. See log for 
+more details
+
+* Try:
+> Run with --stacktrace option to get 
+the stack trace.
+> Run with --info or --debug option to 
+get more log output.
+> Run with --scan to generate a Build 
+Scan (Powered by Develocity).
+> Get more help at 
+https://help.gradle.org.
+
+BUILD FAILED in 18s
+29 actionable tasks: 1 executed, 28 up-to-date

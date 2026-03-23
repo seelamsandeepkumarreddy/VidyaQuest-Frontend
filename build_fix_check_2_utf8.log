@@ -1,0 +1,165 @@
+﻿> Task :app:clean
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:processDebugNavigationResources
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:javaPreCompileDebug
+> Task :app:parseDebugLocalResources
+> Task :app:mergeDebugAssets
+> Task :app:generateDebugRFile
+> Task :app:checkDebugDuplicateClasses
+> Task :app:compressDebugAssets
+> Task :app:desugarDebugFileDependencies
+> Task :app:mergeLibDexDebug
+> Task :app:compileDebugNavigationResources
+> Task :app:mapDebugSourceSetPaths
+> Task :app:checkDebugAarMetadata
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:mergeDebugJniLibFolders
+> Task :app:processDebugManifestForPackage
+> Task :app:validateSigningDebug
+> Task :app:mergeDebugNativeLibs
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so. Run with --info option to learn more.
+
+> Task :app:mergeDebugResources
+> Task :app:processDebugResources
+> Task :app:mergeExtDexDebug
+
+> Task :app:compileDebugKotlin
+./gradlew : e: file:///C:/Users/sande
+/AndroidStudioProjects/RuralQuest/app
+/src/main/java/com/example/ruralquest
+/AdminDashboardScreen.kt:18:37 
+Conflicting import: imported name 
+'Color' is ambiguous.
+At line:1 char:1
++ ./gradlew clean :app:assembleDebug 
+> build_fix_check_2.log 2>&1 ; Get 
+...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpe 
+   cified: (e: file:///C:/U...' is   
+  ambiguous.:String) [], RemoteExc   
+ eption
+    + FullyQualifiedErrorId : Native 
+   CommandError
+ 
+e: file:///C:/Users/sande/AndroidStud
+ioProjects/RuralQuest/app/src/main/ja
+va/com/example/ruralquest/AdminDashbo
+ardScreen.kt:19:37 Conflicting 
+import: imported name 'Color' is 
+ambiguous.
+e: file:///C:/Users/sande/AndroidStud
+ioProjects/RuralQuest/app/src/main/ja
+va/com/example/ruralquest/ClassAnalyt
+icsScreen.kt:19:37 Conflicting 
+import: imported name 'StrokeCap' is 
+ambiguous.
+e: file:///C:/Users/sande/AndroidStud
+ioProjects/RuralQuest/app/src/main/ja
+va/com/example/ruralquest/ClassAnalyt
+icsScreen.kt:20:47 Conflicting 
+import: imported name 'Stroke' is 
+ambiguous.
+e: file:///C:/Users/sande/AndroidStud
+ioProjects/RuralQuest/app/src/main/ja
+va/com/example/ruralquest/ClassAnalyt
+icsScreen.kt:32:47 Conflicting 
+import: imported name 'Stroke' is 
+ambiguous.
+e: file:///C:/Users/sande/AndroidStud
+ioProjects/RuralQuest/app/src/main/ja
+va/com/example/ruralquest/ClassAnalyt
+icsScreen.kt:33:37 Conflicting 
+import: imported name 'StrokeCap' is 
+ambiguous.
+e: file:///C:/Users/sande/AndroidStud
+ioProjects/RuralQuest/app/src/main/ja
+va/com/example/ruralquest/ClassAnalyt
+icsScreen.kt:366:30 Unresolved 
+reference 'analyticData'.
+e: file:///C:/Users/sande/AndroidStud
+ioProjects/RuralQuest/app/src/main/ja
+va/com/example/ruralquest/ClassAnalyt
+icsScreen.kt:552:21 Unresolved 
+reference 'Canvas'.
+e: file:///C:/Users/sande/AndroidStud
+ioProjects/RuralQuest/app/src/main/ja
+va/com/example/ruralquest/ClassAnalyt
+icsScreen.kt:558:42 Function 
+invocation 'size(...)' expected.
+e: file:///C:/Users/sande/AndroidStud
+ioProjects/RuralQuest/app/src/main/ja
+va/com/example/ruralquest/ClassAnalyt
+icsScreen.kt:558:47 Function 
+invocation 'width(...)' expected.
+e: file:///C:/Users/sande/AndroidStud
+ioProjects/RuralQuest/app/src/main/ja
+va/com/example/ruralquest/ClassAnalyt
+icsScreen.kt:559:43 Function 
+invocation 'size(...)' expected.
+e: file:///C:/Users/sande/AndroidStud
+ioProjects/RuralQuest/app/src/main/ja
+va/com/example/ruralquest/ClassAnalyt
+icsScreen.kt:559:48 Function 
+invocation 'height(...)' expected.
+e: file:///C:/Users/sande/AndroidStud
+ioProjects/RuralQuest/app/src/main/ja
+va/com/example/ruralquest/ClassAnalyt
+icsScreen.kt:565:25 Unresolved 
+reference 'drawArc'.
+e: file:///C:/Users/sande/AndroidStud
+ioProjects/RuralQuest/app/src/main/ja
+va/com/example/ruralquest/ClassAnalyt
+icsScreen.kt:575:25 Unresolved 
+reference 'drawArc'.
+e: file:///C:/Users/sande/AndroidStud
+ioProjects/RuralQuest/app/src/main/ja
+va/com/example/ruralquest/ClassAnalyt
+icsScreen.kt:585:25 Unresolved 
+reference 'drawArc'.
+e: file:///C:/Users/sande/AndroidStud
+ioProjects/RuralQuest/app/src/main/ja
+va/com/example/ruralquest/ForgotPassw
+ordScreen.kt:368:43 Unresolved 
+reference 'set'.
+
+> Task :app:compileDebugKotlin FAILED
+
+FAILURE: Build failed with an 
+exception.
+
+* What went wrong:
+Execution failed for task 
+':app:compileDebugKotlin'.
+> A failure occurred while executing 
+org.jetbrains.kotlin.compilerRunner.G
+radleCompilerRunnerWithWorkers$Gradle
+KotlinCompilerWorkAction
+   > Compilation error. See log for 
+more details
+
+* Try:
+> Run with --stacktrace option to 
+get the stack trace.
+> Run with --info or --debug option 
+to get more log output.
+> Run with --scan to generate a 
+Build Scan (Powered by Develocity).
+> Get more help at 
+https://help.gradle.org.
+
+BUILD FAILED in 34s
+30 actionable tasks: 30 executed

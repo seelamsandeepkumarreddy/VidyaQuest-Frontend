@@ -1,0 +1,82 @@
+﻿> Task :app:clean
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:processDebugNavigationResources
+> Task :app:parseDebugLocalResources
+> Task :app:generateDebugRFile
+
+> Task :app:compileDebugKotlin
+./gradlew : e: file:///C:/Users/san
+de/AndroidStudioProjects/RuralQuest
+/app/src/main/java/com/example/rura
+lquest/ContentUploadScreen.kt:151:9
+0 Unresolved reference 
+'toRequestBody'.
+At line:1 char:1
++ ./gradlew clean 
+:app:compileDebugKotlin > 
+build_upload_fix.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotS 
+   pecified: (e: file:///C:/U...t  
+  oRequestBody'.:String) [], Rem   
+ oteException
+    + FullyQualifiedErrorId : Nati 
+   veCommandError
+ 
+e: file:///C:/Users/sande/AndroidSt
+udioProjects/RuralQuest/app/src/mai
+n/java/com/example/ruralquest/Conte
+ntUploadScreen.kt:152:71 
+Unresolved reference 
+'toRequestBody'.
+e: file:///C:/Users/sande/AndroidSt
+udioProjects/RuralQuest/app/src/mai
+n/java/com/example/ruralquest/Conte
+ntUploadScreen.kt:153:79 
+Unresolved reference 
+'toRequestBody'.
+e: file:///C:/Users/sande/AndroidSt
+udioProjects/RuralQuest/app/src/mai
+n/java/com/example/ruralquest/Conte
+ntUploadScreen.kt:154:63 
+Unresolved reference 
+'toRequestBody'.
+e: file:///C:/Users/sande/AndroidSt
+udioProjects/RuralQuest/app/src/mai
+n/java/com/example/ruralquest/Conte
+ntUploadScreen.kt:155:77 
+Unresolved reference 
+'toRequestBody'.
+
+> Task :app:compileDebugKotlin FAILED
+
+FAILURE: Build failed with an 
+exception.
+
+* What went wrong:
+Execution failed for task 
+':app:compileDebugKotlin'.
+> A failure occurred while 
+executing org.jetbrains.kotlin.comp
+ilerRunner.GradleCompilerRunnerWith
+Workers$GradleKotlinCompilerWorkAct
+ion
+   > Compilation error. See log 
+for more details
+
+* Try:
+> Run with --stacktrace option to 
+get the stack trace.
+> Run with --info or --debug 
+option to get more log output.
+> Run with --scan to generate a 
+Build Scan (Powered by Develocity).
+> Get more help at 
+https://help.gradle.org.
+
+BUILD FAILED in 16s
+7 actionable tasks: 7 executed

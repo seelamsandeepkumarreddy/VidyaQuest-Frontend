@@ -1,0 +1,37 @@
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:generateDebugRFile UP-TO-DATE
+> Task :app:compileDebugKotlin
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/AttendanceScreen.kt:420:5 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/ChatbotScreen.kt:283:36 'val Icons.Filled.Send: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Send.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/ClassAnalyticsScreen.kt:406:25 'fun LinearProgressIndicator(progress: Float, modifier: Modifier = ..., color: Color = ..., trackColor: Color = ..., strokeCap: StrokeCap = ...): Unit' is deprecated. Use the overload that takes `progress` as a lambda.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/ContentUploadScreen.kt:288:114 'fun Modifier.menuAnchor(): Modifier' is deprecated. Use overload that takes MenuAnchorType and enabled parameters.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/ContentUploadScreen.kt:302:139 'fun Modifier.menuAnchor(): Modifier' is deprecated. Use overload that takes MenuAnchorType and enabled parameters.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/ContentUploadScreen.kt:316:125 'fun Modifier.menuAnchor(): Modifier' is deprecated. Use overload that takes MenuAnchorType and enabled parameters.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/CreateAssignmentScreen.kt:226:42 'fun Modifier.menuAnchor(): Modifier' is deprecated. Use overload that takes MenuAnchorType and enabled parameters.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/CreateAssignmentScreen.kt:298:34 'fun Modifier.menuAnchor(): Modifier' is deprecated. Use overload that takes MenuAnchorType and enabled parameters.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/LessonScreen.kt:92:13 'fun LinearProgressIndicator(progress: Float, modifier: Modifier = ..., color: Color = ..., trackColor: Color = ..., strokeCap: StrokeCap = ...): Unit' is deprecated. Use the overload that takes `progress` as a lambda.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/LessonScreen.kt:421:17 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/MainActivity.kt:361:21 Condition is always 'false'.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/MainActivity.kt:589:21 Condition is always 'false'.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/MainActivity.kt:609:21 Condition is always 'false'.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/MainActivity.kt:925:37 'when' is exhaustive so 'else' is redundant here.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/MainActivity.kt:2417:17 Condition is always 'false'.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/MainActivity.kt:2418:31 Condition is always 'false'.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/ManageUsersScreen.kt:427:32 'fun String.capitalize(): String' is deprecated. Use replaceFirstChar instead.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/OfflineDownloadsScreen.kt:139:17 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/PostQuizRewardsScreen.kt:365:25 'fun LinearProgressIndicator(progress: Float, modifier: Modifier = ..., color: Color = ..., trackColor: Color = ..., strokeCap: StrokeCap = ...): Unit' is deprecated. Use the overload that takes `progress` as a lambda.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/QuizScreen.kt:171:17 'fun LinearProgressIndicator(progress: Float, modifier: Modifier = ..., color: Color = ..., trackColor: Color = ..., strokeCap: StrokeCap = ...): Unit' is deprecated. Use the overload that takes `progress` as a lambda.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/ReportsScreen.kt:308:13 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/ReportsScreen.kt:412:9 'fun LinearProgressIndicator(progress: Float, modifier: Modifier = ..., color: Color = ..., trackColor: Color = ..., strokeCap: StrokeCap = ...): Unit' is deprecated. Use the overload that takes `progress` as a lambda.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/SubjectChaptersScreen.kt:108:21 'fun LinearProgressIndicator(progress: Float, modifier: Modifier = ..., color: Color = ..., trackColor: Color = ..., strokeCap: StrokeCap = ...): Unit' is deprecated. Use the overload that takes `progress` as a lambda.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/SubjectChaptersScreen.kt:268:17 'fun LinearProgressIndicator(progress: Float, modifier: Modifier = ..., color: Color = ..., trackColor: Color = ..., strokeCap: StrokeCap = ...): Unit' is deprecated. Use the overload that takes `progress` as a lambda.
+w: file:///C:/Users/sande/AndroidStudioProjects/RuralQuest/app/src/main/java/com/example/ruralquest/SubjectsScreen.kt:158:13 'fun LinearProgressIndicator(progress: Float, modifier: Modifier = ..., color: Color = ..., trackColor: Color = ..., strokeCap: StrokeCap = ...): Unit' is deprecated. Use the overload that takes `progress` as a lambda.
+
+BUILD SUCCESSFUL in 33s
+6 actionable tasks: 1 executed, 5 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.1.0/userguide/configuration_cache_enabling.html

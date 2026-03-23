@@ -1,0 +1,25 @@
+Total Offline Chapters defined in MainActivity: 148
+Chapters with less than 10 formulas:
+ - वाख: 0 formulas
+ - दो बैलों की कथा: 0 formulas
+ - Triangles: 0 formulas
+ - Forest Society and Colonialism: 0 formulas
+ - Metals and Non-metals: 0 formulas
+ - Diversity in Living Organisms: 0 formulas
+ - Ruling the Countryside: 0 formulas
+ - चंद्र गहना से लौटती बेर: 0 formulas
+ - Tribal Diku: 0 formulas
+ - मेघ आए: 0 formulas
+ - From Trade to Territory: 0 formulas
+ - The Making of a Global World: 0 formulas
+ - सवैये: 0 formulas
+ - Quadratic Equations: 0 formulas
+ - Gravitation: 0 formulas
+ - Synthetic Fibres & Plastics: 0 formulas
+ - The Fundamental Unit of Life: 0 formulas
+ - From the Diary of Anne Frank: 0 formulas
+ - Natural Resources: 0 formulas
+ - साखियाँ एवं सबद: 0 formulas
+ - यमराज की दिशा: 0 formulas
+ - Statistics: 0 formulas
+ - Microorganisms: 0 formulas

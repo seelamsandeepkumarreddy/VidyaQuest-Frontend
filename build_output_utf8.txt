@@ -1,0 +1,61 @@
+﻿> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:generateDebugRFile UP-TO-DATE
+
+> Task :app:compileDebugKotlin FAILED
+.\gradlew.bat : e: file:///C:/Users/sande/A
+ndroidStudioProjects/RuralQuest/app/src/mai
+n/java/com/example/ruralquest/ForceChangePa
+sswordScreen.kt:70:63 Unresolved reference 
+'ic_security'.
+At line:1 char:1
++ .\gradlew.bat compileDebugKotlin > 
+build_output.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified 
+   : (e: file:///C:/U... 'ic_security'.:S  
+  tring) [], RemoteException
+    + FullyQualifiedErrorId : NativeComman 
+   dError
+ 
+e: file:///C:/Users/sande/AndroidStudioProj
+ects/RuralQuest/app/src/main/java/com/examp
+le/ruralquest/LoginScreen.kt:237:45 
+Unresolved reference 'sessionManager'.
+e: file:///C:/Users/sande/AndroidStudioProj
+ects/RuralQuest/app/src/main/java/com/examp
+le/ruralquest/MainActivity.kt:687:21 No 
+parameter with name 'sessionManager' found.
+e: file:///C:/Users/sande/AndroidStudioProj
+ects/RuralQuest/app/src/main/java/com/examp
+le/ruralquest/MainActivity.kt:729:48 
+Unresolved reference 'getUserEmail'.
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task 
+':app:compileDebugKotlin'.
+> A failure occurred while executing org.je
+tbrains.kotlin.compilerRunner.GradleCompile
+rRunnerWithWorkers$GradleKotlinCompilerWork
+Action
+   > Compilation error. See log for more 
+details
+
+* Try:
+> Run with --stacktrace option to get the 
+stack trace.
+> Run with --info or --debug option to get 
+more log output.
+> Run with --scan to generate a Build Scan 
+(Powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 10s
+6 actionable tasks: 1 executed, 5 up-to-date

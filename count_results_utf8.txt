@@ -1,0 +1,24 @@
+﻿--- Implemented Chapter Counts ---
+Grade 8 - Math: 15 chapters
+Grade 9 - Math: 13 chapters
+Grade 10 - Math: 14 chapters
+Grade 8 - Science: 18 chapters
+Grade 9 - Science: 15 chapters
+Grade 10 - Science: 16 chapters
+Grade 8 - English: 10 chapters
+Grade 9 - English: 10 chapters
+Grade 10 - English: 13 chapters
+Grade 8 - Social Studies: 0 chapters
+Grade 9 - Social Studies: 0 chapters
+Grade 10 - Social Studies: 0 chapters
+Grade 8 - Hindi: 18 chapters
+Grade 9 - Hindi: 17 chapters
+Grade 10 - Hindi: 10 chapters
+Grade 8 - Telugu: 8 chapters
+Grade 9 - Telugu: 11 chapters
+Grade 10 - Telugu: 10 chapters
+
+--- Summary of Deficiencies ---
+Grade 8 Social Studies needs 5 more chapters (currently 0).
+Grade 9 Social Studies needs 5 more chapters (currently 0).
+Grade 10 Social Studies needs 5 more chapters (currently 0).
